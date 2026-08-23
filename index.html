@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>بيانو ملك 🎹</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="neb neb-1"></div>
+<div class="neb neb-2"></div>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <span class="eyebrow">play for me</span>
+    <h1 class="title">بيانو ملك 🎹</h1>
+  </header>
+
+  <!-- NOTE DISPLAY -->
+  <div class="note-display" id="note-display">
+    <div class="note-icon" id="note-icon">🎵</div>
+    <p class="note-msg" id="note-msg">اضغطي على أي مفتاح…</p>
+  </div>
+
+  <!-- VISUAL BARS -->
+  <div class="viz-bars" id="viz-bars">
+    <div class="vbar"></div><div class="vbar"></div><div class="vbar"></div>
+    <div class="vbar"></div><div class="vbar"></div><div class="vbar"></div>
+    <div class="vbar"></div><div class="vbar"></div><div class="vbar"></div>
+    <div class="vbar"></div><div class="vbar"></div><div class="vbar"></div>
+    <div class="vbar"></div><div class="vbar"></div><div class="vbar"></div>
+    <div class="vbar"></div><div class="vbar"></div><div class="vbar"></div>
+  </div>
+
+  <!-- PIANO -->
+  <div class="piano-container">
+    <div class="piano-body">
+      <div class="piano-top-strip"></div>
+      <div class="keys-wrap" id="keys-wrap">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+    <div class="piano-legs">
+      <div class="leg left-leg"></div>
+      <div class="leg right-leg"></div>
+    </div>
+  </div>
+
+  <!-- KEYBOARD HINT -->
+  <p class="kb-hint">كيبورد: A S D F G H J K L Z X C V B</p>
+
+  <p class="footer">made with love &nbsp;·&nbsp; only for Malak 💗</p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
